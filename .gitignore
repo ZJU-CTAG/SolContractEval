@@ -1,0 +1,42 @@
+############################
+# OS / Editor
+############################
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.swp
+*.swo
+
+############################
+# Python
+############################
+__pycache__/
+*.py[cod]
+build/
+dist/
+*.egg-info/
+venv/
+.env/
+.venv/
+
+############################
+# Logs / Temp
+############################
+*.log
+*.tmp
+*.out
+
+############################
+# Experiment Outputs
+############################
+results/generated_contract/
+results/compile_success/
+results/model_performance/
+
+############################
+# Secrets
+############################
+*.key
+*.pem
+*.env

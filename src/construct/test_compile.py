@@ -55,6 +55,7 @@ def compilation_test(model_name):
     output_path = "../results/compile_success"
     document_path = "../results/model_performance"
     os.makedirs(os.path.join(output_path, model_name), exist_ok=True)
+    os.makedirs(os.path.join(document_path), exist_ok=True)
     with open(info_path, "r") as f:
         info = json.load(f)
     success_sum_list = {}

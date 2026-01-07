@@ -3,8 +3,8 @@ import os
 import shutil
 import urllib.request,urllib.error
 
-contract_folder = "/data/zhifanye/contract_code"
-output_folder = "/home/zhifanye/codegen/data_process/benchmark_contruct/dataset/benchmark_initial"
+contract_folder = "path/to/contract_files"
+output_folder = "path/to/benchmark_initial"
 if not os.path.exists(output_folder): os.mkdir(output_folder)
 with open("../document/top_8000.json", "r") as f:
     contract_info = json.load(f)
